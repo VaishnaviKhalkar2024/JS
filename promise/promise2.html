@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><script src="https://code.jquery.com/jquery-4.0.0.min.js" integrity="sha256-OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao=" crossorigin="anonymous"></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+
+      function promise(){
+        return new Promise(function(resolve,reject){
+           console.log('waiting for the some time');
+
+           $.get("https://jsonplaceholder.typicode.com/users",
+           function(data){
+            console.log(data);
+
+           }).fail((err)=>{
+            reject('rejected')
+           });
+           setTimeout(() => {  },3000);
+        });
+      }
+      promise()
+      .then((result)=>{
+        console.log(result);
+      })
+      .catch((error)=>{
+         console.log(error);
+      })
+
+    </script>
+</body>
+</html>

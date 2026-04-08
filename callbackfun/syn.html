@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+<script>
+//asyncronous function
+    // console.log("hello1");
+    // setTimeout(() => {
+    //     console.log("hello3");
+    // }, 3550);
+    // console.log("hello4");
+    // console.log("hello5");
+
+
+    //asy function
+//     function vasi(name,myname){
+//         myname();
+//     console.log(name);
+//     }
+//    let a=()=>{
+//     console.log("hello");
+//    }
+//     setTimeout(() => {
+//         vasi('vaish',a);
+//     }, 3000);
+
+
+// function sum(x,y,sumcall){
+//     sumcall(x,y);
+// }
+// function result1(x,y){
+//  console.log(x+y);
+// };
+// setTimeout(() => {
+// sum(29,564,result1);
+// }, 4000);
+
+//nested callback
+// function getstudroll(roll, getroll){
+    
+//     setTimeout(()=>{
+//         console.log(roll);
+//     },4000);
+//     if(getroll){
+//         getroll();
+//     }
+// }
+// getstudroll(1,()=>{
+//     getstudroll(2,()=>{
+//         getstudroll(3,()=>{
+//             getstudroll(4);
+//         });
+//     });
+// });
+
+
+function getstudroll(roll, getroll){
+    
+    setTimeout(()=>{
+        console.log(roll);
+        if(getroll){
+        getroll();
+    }
+    },4000);
+    
+}
+getstudroll(1,()=>{
+console.log("searching 2nd student Data");
+    getstudroll(2,()=>{
+     console.log("searching 3nd student Data");
+        getstudroll(3,()=>{
+             console.log("searching 4nd student Data");
+            getstudroll(4);
+        });
+    });
+});
+
+</script>
+</body>
+</html>

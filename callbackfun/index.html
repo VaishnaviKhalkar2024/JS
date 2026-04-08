@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+    <script>
+        //settime
+        // function hello1(){
+        //  document.write('hello vaishnavi');
+        // }
+        // function hello2(){
+        //  document.write('hellon');
+        // }
+        // hello1();
+        // setTimeout(() => {
+        //     hello2();
+        // }, 5000);
+
+
+
+        //callback function
+    //     function hello1(name,function1){
+    //         document.write("hello"+name +"<br/>");
+    //         function1();
+    //     }
+    //     function hello2(){
+    //       document.write("i am vaishnavi");
+    //     }
+        
+    //    setTimeout(() => {  //setTime
+    //     hello1('kiran',hello2);
+    //    }, 4000);
+
+
+    function hello(a,b ,myname){
+        return myname(a,b);
+
+    }
+    // const add=hello(2,5,function(n1,n2){
+    //    return n1+n2;
+    // });
+    // const sub=hello(2,5,function(n1,n2){
+    //    return n1-n2;
+   
+    // });
+    //  document.write('add is'+add+"<br/>");
+     
+    //  setTimeout(() => {
+    //     document.write('sum is'+sub);
+    //  }, 3000);
+
+    
+
+
+
+
+    function calci(a,b,doSomething){
+return doSomething(a,b);
+}
+const add=(a,b)=>a+b;
+const addresult=calci(10,5,add);
+const subs=(a,b)=>a-b;
+const subresult=calci(10,5,subs);
+const multi=(a,b)=>a*b;
+const multiresult=calci(10,5,multi);
+const div=(a,b)=>a/b;
+const divresult=calci(10,5,div);
+document.write("sum is:"+addresult+"<br>");
+document.write("subs is:"+subresult+"<br>");
+document.write("Multi is:"+multiresult+"<br>");
+document.write("Div is:"+divresult+"<br>");
+    </script>
+</body>
+</html>

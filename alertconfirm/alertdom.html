@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <ul> </button></li>
+             <li id="item-1"><button onclick="hello(1);">delete</button></li>
+            <li id="item-2"><button onclick="hello(2);">delete</button></li>
+            <li id="item-3"><button onclick="hello(3);"> delete </button></li>
+            <li id="item-4"><button onclick="hello(4);"> delete</button></li>
+        </ul>
+    </div>
+    <script>
+        function hello(itemId){
+        let result=confirm("are you  really delete this items");
+       if(result){
+        let listItem=document.getElementById("item-"+itemId);
+
+        if(listItem){
+            listItem.remove();
+        }
+        alert("item is deleted");
+       }
+       else{
+         document.write("deletion cancelled");
+       }
+    }
+    </script>
+    
+
+</body>
+</html>

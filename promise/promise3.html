@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+// let f1=new Promise((resolve,reject)=>{
+//     setTimeout(() => {
+//         console.log("its 1st promise");
+//         resolve(10);
+//     }, 3000);
+// })
+// let f2=new Promise((resolve,reject)=>{
+//     setTimeout(() => {
+//         console.log("its 2st promise");
+//         resolve(20);
+//     }, 3000);
+// })
+// let f3=new Promise((resolve,reject)=>{
+//     setTimeout(() => {
+//         console.log("its 3rd promise");
+//         resolve(30);
+//     }, 3000);
+// })
+//    let sum=0;
+// Promise.all([f1,f2,f3]).then((result)=>{
+//     for(let i in result)
+// {
+//     sum=result[i]+sum;
+// }
+//     console.log(result);
+//     console.log(`sim is ${sum}`);
+// })
+// .catch((error)=>{
+//     console.log(error);
+// })
+
+
+
+
+let callfun=function(data,message){
+    return function(resolve,reject){
+        setTimeout(() => {
+            console.log('its calll function '+message);
+            resolve(data);
+        }, 200);
+    }
+}
+let p1=new Promise (callfun(10,'hello1'));
+let p2=new Promise (callfun(12,'hello2'));
+
+let sum=0;
+Promise.all([p1,p2,]).then((result)=>{
+    for(let i in result)
+{
+    sum=result[i]+sum;
+}
+    console.log(result);
+    console.log(`sim is ${sum}`);
+})
+.catch((error)=>{
+    console.log(error);
+
+    })
+    </script>
+</body>
+</html>
